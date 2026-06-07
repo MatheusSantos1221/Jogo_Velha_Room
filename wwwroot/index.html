@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+
+    <title>Jogo da Velha</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- ENFEITES DE FUNDO -->
+    <div class="bg-circle circle-1"></div>
+    <div class="bg-circle circle-2"></div>
+
+    <!-- ===== LOBBY ===== -->
+    <div class="lobby" id="lobby">
+
+        <h1>Salas disponíveis</h1>
+
+        <div class="rooms-list" id="roomsList">
+            <!--
+            <div class="room">Sala 1</div>
+            -->
+        </div>
+
+        <button id="btnCreateRoom">Criar Sala</button>
+    </div>
+
+    <!-- ===== JOGO ===== -->
+    <div class="game hidden" id="game">
+
+        <h1>Jogo da Velha</h1>
+
+        <div class="board">
+            <div class="cell" id="0"></div>
+            <div class="cell" id="1"></div>
+            <div class="cell" id="2"></div>
+
+            <div class="cell" id="3"></div>
+            <div class="cell" id="4"></div>
+            <div class="cell" id="5"></div>
+
+            <div class="cell" id="6"></div>
+            <div class="cell" id="7"></div>
+            <div class="cell" id="8"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

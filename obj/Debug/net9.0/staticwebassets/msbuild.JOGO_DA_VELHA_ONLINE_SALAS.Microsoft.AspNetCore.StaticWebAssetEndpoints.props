@@ -1,0 +1,40 @@
+﻿<Project>
+  <ItemGroup>
+    <StaticWebAssetEndpoint Include="_content/JOGO_DA_VELHA_ONLINE_SALAS/index.btxalckt9f.html">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\index.html'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"btxalckt9f"},{"Name":"integrity","Value":"sha256-ry6xOAC0Q/IZDmNZxeRWQRLsztwgo1UfVu55FZHw1G0="},{"Name":"label","Value":"_content/JOGO_DA_VELHA_ONLINE_SALAS/index.html"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"1368"},{"Name":"Content-Type","Value":"text/html"},{"Name":"ETag","Value":"\u0022ry6xOAC0Q/IZDmNZxeRWQRLsztwgo1UfVu55FZHw1G0=\u0022"},{"Name":"Last-Modified","Value":"Fri, 09 Jan 2026 22:32:01 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/JOGO_DA_VELHA_ONLINE_SALAS/index.html">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\index.html'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-ry6xOAC0Q/IZDmNZxeRWQRLsztwgo1UfVu55FZHw1G0="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"no-cache"},{"Name":"Content-Length","Value":"1368"},{"Name":"Content-Type","Value":"text/html"},{"Name":"ETag","Value":"\u0022ry6xOAC0Q/IZDmNZxeRWQRLsztwgo1UfVu55FZHw1G0=\u0022"},{"Name":"Last-Modified","Value":"Fri, 09 Jan 2026 22:32:01 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/JOGO_DA_VELHA_ONLINE_SALAS/script.bpsdhphsxd.js">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\script.js'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"bpsdhphsxd"},{"Name":"integrity","Value":"sha256-j5dLtrXqQ2BnMmUpjge92TAZfqKEfa3t6ybGRdW6pvo="},{"Name":"label","Value":"_content/JOGO_DA_VELHA_ONLINE_SALAS/script.js"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"2974"},{"Name":"Content-Type","Value":"text/javascript"},{"Name":"ETag","Value":"\u0022j5dLtrXqQ2BnMmUpjge92TAZfqKEfa3t6ybGRdW6pvo=\u0022"},{"Name":"Last-Modified","Value":"Fri, 09 Jan 2026 22:34:07 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/JOGO_DA_VELHA_ONLINE_SALAS/script.js">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\script.js'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-j5dLtrXqQ2BnMmUpjge92TAZfqKEfa3t6ybGRdW6pvo="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"no-cache"},{"Name":"Content-Length","Value":"2974"},{"Name":"Content-Type","Value":"text/javascript"},{"Name":"ETag","Value":"\u0022j5dLtrXqQ2BnMmUpjge92TAZfqKEfa3t6ybGRdW6pvo=\u0022"},{"Name":"Last-Modified","Value":"Fri, 09 Jan 2026 22:34:07 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/JOGO_DA_VELHA_ONLINE_SALAS/style.css">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\style.css'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-qOMDCLoSASzd1kmKimkZNd8sBZOVat0yUhZI5wvreww="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"no-cache"},{"Name":"Content-Length","Value":"2322"},{"Name":"Content-Type","Value":"text/css"},{"Name":"ETag","Value":"\u0022qOMDCLoSASzd1kmKimkZNd8sBZOVat0yUhZI5wvreww=\u0022"},{"Name":"Last-Modified","Value":"Fri, 09 Jan 2026 00:56:19 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/JOGO_DA_VELHA_ONLINE_SALAS/style.sbziltleod.css">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\style.css'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"sbziltleod"},{"Name":"integrity","Value":"sha256-qOMDCLoSASzd1kmKimkZNd8sBZOVat0yUhZI5wvreww="},{"Name":"label","Value":"_content/JOGO_DA_VELHA_ONLINE_SALAS/style.css"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"2322"},{"Name":"Content-Type","Value":"text/css"},{"Name":"ETag","Value":"\u0022qOMDCLoSASzd1kmKimkZNd8sBZOVat0yUhZI5wvreww=\u0022"},{"Name":"Last-Modified","Value":"Fri, 09 Jan 2026 00:56:19 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+  </ItemGroup>
+</Project>

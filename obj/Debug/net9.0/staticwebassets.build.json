@@ -1,0 +1,1042 @@
+{
+  "Version": 1,
+  "Hash": "b1LSFJZi6dZaDHM6UJgh8ym+Y5Eo8guQ3F8FQvLcZqo=",
+  "Source": "JOGO_DA_VELHA_ONLINE_SALAS",
+  "BasePath": "_content/JOGO_DA_VELHA_ONLINE_SALAS",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [
+    {
+      "Name": "JOGO_DA_VELHA_ONLINE_SALAS\\wwwroot",
+      "Source": "JOGO_DA_VELHA_ONLINE_SALAS",
+      "ContentRoot": "C:\\Users\\Matheus\\Documents\\ProjetoSiteOnline\\JOGO_DA_VELHA_ONLINE_SALAS\\wwwroot\\",
+      "BasePath": "_content/JOGO_DA_VELHA_ONLINE_SALAS",
+      "Pattern": "**"
+    }
+  ],
+  "Assets": [
+    {
+      "Identity": "C:\\Users\\Matheus\\Documents\\ProjetoSiteOnline\\JOGO_DA_VELHA_ONLINE_SALAS\\obj\\Debug\\net9.0\\compressed\\6mpiudmka1-sbziltleod.gz",
+      "SourceId": "JOGO_DA_VELHA_ONLINE_SALAS",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\Matheus\\Documents\\ProjetoSiteOnline\\JOGO_DA_VELHA_ONLINE_SALAS\\obj\\Debug\\net9.0\\compressed\\",
+      "BasePath": "_content/JOGO_DA_VELHA_ONLINE_SALAS",
+      "RelativePath": "style#[.{fingerprint=sbziltleod}]?.css.gz",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Alternative",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "C:\\Users\\Matheus\\Documents\\ProjetoSiteOnline\\JOGO_DA_VELHA_ONLINE_SALAS\\wwwroot\\style.css",
+      "AssetTraitName": "Content-Encoding",
+      "AssetTraitValue": "gzip",
+      "Fingerprint": "l6he5z2f63",
+      "Integrity": "fb/k4ZQVpr9k+pyAl4mTuXAblEgouiPFVq3eP4+0Z/Y=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "C:\\Users\\Matheus\\Documents\\ProjetoSiteOnline\\JOGO_DA_VELHA_ONLINE_SALAS\\wwwroot\\style.css"
+    },
+    {
+      "Identity": "C:\\Users\\Matheus\\Documents\\ProjetoSiteOnline\\JOGO_DA_VELHA_ONLINE_SALAS\\obj\\Debug\\net9.0\\compressed\\88r7xuc7cq-bpsdhphsxd.gz",
+      "SourceId": "JOGO_DA_VELHA_ONLINE_SALAS",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\Matheus\\Documents\\ProjetoSiteOnline\\JOGO_DA_VELHA_ONLINE_SALAS\\obj\\Debug\\net9.0\\compressed\\",
+      "BasePath": "_content/JOGO_DA_VELHA_ONLINE_SALAS",
+      "RelativePath": "script#[.{fingerprint=bpsdhphsxd}]?.js.gz",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Alternative",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "C:\\Users\\Matheus\\Documents\\ProjetoSiteOnline\\JOGO_DA_VELHA_ONLINE_SALAS\\wwwroot\\script.js",
+      "AssetTraitName": "Content-Encoding",
+      "AssetTraitValue": "gzip",
+      "Fingerprint": "jeo9o2um47",
+      "Integrity": "y6NAMvDdcwBG9weaWpiCf4/+xbVe8Nrqg1y/E+SOIJQ=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "C:\\Users\\Matheus\\Documents\\ProjetoSiteOnline\\JOGO_DA_VELHA_ONLINE_SALAS\\wwwroot\\script.js"
+    },
+    {
+      "Identity": "C:\\Users\\Matheus\\Documents\\ProjetoSiteOnline\\JOGO_DA_VELHA_ONLINE_SALAS\\obj\\Debug\\net9.0\\compressed\\ll2s2zhxtp-btxalckt9f.gz",
+      "SourceId": "JOGO_DA_VELHA_ONLINE_SALAS",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\Matheus\\Documents\\ProjetoSiteOnline\\JOGO_DA_VELHA_ONLINE_SALAS\\obj\\Debug\\net9.0\\compressed\\",
+      "BasePath": "_content/JOGO_DA_VELHA_ONLINE_SALAS",
+      "RelativePath": "index#[.{fingerprint=btxalckt9f}]?.html.gz",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Alternative",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "C:\\Users\\Matheus\\Documents\\ProjetoSiteOnline\\JOGO_DA_VELHA_ONLINE_SALAS\\wwwroot\\index.html",
+      "AssetTraitName": "Content-Encoding",
+      "AssetTraitValue": "gzip",
+      "Fingerprint": "tfi8l2hoi6",
+      "Integrity": "WZw1MkzF3KMe79G8cPJiysOrK6cJIlWv2HVLpQBEjv4=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "C:\\Users\\Matheus\\Documents\\ProjetoSiteOnline\\JOGO_DA_VELHA_ONLINE_SALAS\\wwwroot\\index.html"
+    },
+    {
+      "Identity": "C:\\Users\\Matheus\\Documents\\ProjetoSiteOnline\\JOGO_DA_VELHA_ONLINE_SALAS\\wwwroot\\index.html",
+      "SourceId": "JOGO_DA_VELHA_ONLINE_SALAS",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\Matheus\\Documents\\ProjetoSiteOnline\\JOGO_DA_VELHA_ONLINE_SALAS\\wwwroot\\",
+      "BasePath": "_content/JOGO_DA_VELHA_ONLINE_SALAS",
+      "RelativePath": "index#[.{fingerprint}]?.html",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "btxalckt9f",
+      "Integrity": "ry6xOAC0Q/IZDmNZxeRWQRLsztwgo1UfVu55FZHw1G0=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\index.html"
+    },
+    {
+      "Identity": "C:\\Users\\Matheus\\Documents\\ProjetoSiteOnline\\JOGO_DA_VELHA_ONLINE_SALAS\\wwwroot\\script.js",
+      "SourceId": "JOGO_DA_VELHA_ONLINE_SALAS",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\Matheus\\Documents\\ProjetoSiteOnline\\JOGO_DA_VELHA_ONLINE_SALAS\\wwwroot\\",
+      "BasePath": "_content/JOGO_DA_VELHA_ONLINE_SALAS",
+      "RelativePath": "script#[.{fingerprint}]?.js",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "bpsdhphsxd",
+      "Integrity": "j5dLtrXqQ2BnMmUpjge92TAZfqKEfa3t6ybGRdW6pvo=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\script.js"
+    },
+    {
+      "Identity": "C:\\Users\\Matheus\\Documents\\ProjetoSiteOnline\\JOGO_DA_VELHA_ONLINE_SALAS\\wwwroot\\style.css",
+      "SourceId": "JOGO_DA_VELHA_ONLINE_SALAS",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\Matheus\\Documents\\ProjetoSiteOnline\\JOGO_DA_VELHA_ONLINE_SALAS\\wwwroot\\",
+      "BasePath": "_content/JOGO_DA_VELHA_ONLINE_SALAS",
+      "RelativePath": "style#[.{fingerprint}]?.css",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "sbziltleod",
+      "Integrity": "qOMDCLoSASzd1kmKimkZNd8sBZOVat0yUhZI5wvreww=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\style.css"
+    }
+  ],
+  "Endpoints": [
+    {
+      "Route": "index.btxalckt9f.html",
+      "AssetFile": "C:\\Users\\Matheus\\Documents\\ProjetoSiteOnline\\JOGO_DA_VELHA_ONLINE_SALAS\\obj\\Debug\\net9.0\\compressed\\ll2s2zhxtp-btxalckt9f.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.002028397566"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "492"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"WZw1MkzF3KMe79G8cPJiysOrK6cJIlWv2HVLpQBEjv4=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Fri, 09 Jan 2026 22:32:01 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"ry6xOAC0Q/IZDmNZxeRWQRLsztwgo1UfVu55FZHw1G0=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "btxalckt9f"
+        },
+        {
+          "Name": "label",
+          "Value": "index.html"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-ry6xOAC0Q/IZDmNZxeRWQRLsztwgo1UfVu55FZHw1G0="
+        }
+      ]
+    },
+    {
+      "Route": "index.btxalckt9f.html",
+      "AssetFile": "C:\\Users\\Matheus\\Documents\\ProjetoSiteOnline\\JOGO_DA_VELHA_ONLINE_SALAS\\wwwroot\\index.html",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1368"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"ry6xOAC0Q/IZDmNZxeRWQRLsztwgo1UfVu55FZHw1G0=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Fri, 09 Jan 2026 22:32:01 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "btxalckt9f"
+        },
+        {
+          "Name": "label",
+          "Value": "index.html"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-ry6xOAC0Q/IZDmNZxeRWQRLsztwgo1UfVu55FZHw1G0="
+        }
+      ]
+    },
+    {
+      "Route": "index.btxalckt9f.html.gz",
+      "AssetFile": "C:\\Users\\Matheus\\Documents\\ProjetoSiteOnline\\JOGO_DA_VELHA_ONLINE_SALAS\\obj\\Debug\\net9.0\\compressed\\ll2s2zhxtp-btxalckt9f.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "492"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"WZw1MkzF3KMe79G8cPJiysOrK6cJIlWv2HVLpQBEjv4=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Fri, 09 Jan 2026 22:32:01 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "btxalckt9f"
+        },
+        {
+          "Name": "label",
+          "Value": "index.html.gz"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-WZw1MkzF3KMe79G8cPJiysOrK6cJIlWv2HVLpQBEjv4="
+        }
+      ]
+    },
+    {
+      "Route": "index.html",
+      "AssetFile": "C:\\Users\\Matheus\\Documents\\ProjetoSiteOnline\\JOGO_DA_VELHA_ONLINE_SALAS\\obj\\Debug\\net9.0\\compressed\\ll2s2zhxtp-btxalckt9f.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.002028397566"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "492"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"WZw1MkzF3KMe79G8cPJiysOrK6cJIlWv2HVLpQBEjv4=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Fri, 09 Jan 2026 22:32:01 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"ry6xOAC0Q/IZDmNZxeRWQRLsztwgo1UfVu55FZHw1G0=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-ry6xOAC0Q/IZDmNZxeRWQRLsztwgo1UfVu55FZHw1G0="
+        }
+      ]
+    },
+    {
+      "Route": "index.html",
+      "AssetFile": "C:\\Users\\Matheus\\Documents\\ProjetoSiteOnline\\JOGO_DA_VELHA_ONLINE_SALAS\\wwwroot\\index.html",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1368"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"ry6xOAC0Q/IZDmNZxeRWQRLsztwgo1UfVu55FZHw1G0=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Fri, 09 Jan 2026 22:32:01 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-ry6xOAC0Q/IZDmNZxeRWQRLsztwgo1UfVu55FZHw1G0="
+        }
+      ]
+    },
+    {
+      "Route": "index.html.gz",
+      "AssetFile": "C:\\Users\\Matheus\\Documents\\ProjetoSiteOnline\\JOGO_DA_VELHA_ONLINE_SALAS\\obj\\Debug\\net9.0\\compressed\\ll2s2zhxtp-btxalckt9f.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "492"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"WZw1MkzF3KMe79G8cPJiysOrK6cJIlWv2HVLpQBEjv4=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Fri, 09 Jan 2026 22:32:01 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-WZw1MkzF3KMe79G8cPJiysOrK6cJIlWv2HVLpQBEjv4="
+        }
+      ]
+    },
+    {
+      "Route": "script.bpsdhphsxd.js",
+      "AssetFile": "C:\\Users\\Matheus\\Documents\\ProjetoSiteOnline\\JOGO_DA_VELHA_ONLINE_SALAS\\obj\\Debug\\net9.0\\compressed\\88r7xuc7cq-bpsdhphsxd.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.001088139282"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "918"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"y6NAMvDdcwBG9weaWpiCf4/+xbVe8Nrqg1y/E+SOIJQ=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Fri, 09 Jan 2026 22:34:07 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"j5dLtrXqQ2BnMmUpjge92TAZfqKEfa3t6ybGRdW6pvo=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "bpsdhphsxd"
+        },
+        {
+          "Name": "label",
+          "Value": "script.js"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-j5dLtrXqQ2BnMmUpjge92TAZfqKEfa3t6ybGRdW6pvo="
+        }
+      ]
+    },
+    {
+      "Route": "script.bpsdhphsxd.js",
+      "AssetFile": "C:\\Users\\Matheus\\Documents\\ProjetoSiteOnline\\JOGO_DA_VELHA_ONLINE_SALAS\\wwwroot\\script.js",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "2974"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"j5dLtrXqQ2BnMmUpjge92TAZfqKEfa3t6ybGRdW6pvo=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Fri, 09 Jan 2026 22:34:07 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "bpsdhphsxd"
+        },
+        {
+          "Name": "label",
+          "Value": "script.js"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-j5dLtrXqQ2BnMmUpjge92TAZfqKEfa3t6ybGRdW6pvo="
+        }
+      ]
+    },
+    {
+      "Route": "script.bpsdhphsxd.js.gz",
+      "AssetFile": "C:\\Users\\Matheus\\Documents\\ProjetoSiteOnline\\JOGO_DA_VELHA_ONLINE_SALAS\\obj\\Debug\\net9.0\\compressed\\88r7xuc7cq-bpsdhphsxd.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "918"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"y6NAMvDdcwBG9weaWpiCf4/+xbVe8Nrqg1y/E+SOIJQ=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Fri, 09 Jan 2026 22:34:07 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "bpsdhphsxd"
+        },
+        {
+          "Name": "label",
+          "Value": "script.js.gz"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-y6NAMvDdcwBG9weaWpiCf4/+xbVe8Nrqg1y/E+SOIJQ="
+        }
+      ]
+    },
+    {
+      "Route": "script.js",
+      "AssetFile": "C:\\Users\\Matheus\\Documents\\ProjetoSiteOnline\\JOGO_DA_VELHA_ONLINE_SALAS\\obj\\Debug\\net9.0\\compressed\\88r7xuc7cq-bpsdhphsxd.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.001088139282"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "918"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"y6NAMvDdcwBG9weaWpiCf4/+xbVe8Nrqg1y/E+SOIJQ=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Fri, 09 Jan 2026 22:34:07 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"j5dLtrXqQ2BnMmUpjge92TAZfqKEfa3t6ybGRdW6pvo=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-j5dLtrXqQ2BnMmUpjge92TAZfqKEfa3t6ybGRdW6pvo="
+        }
+      ]
+    },
+    {
+      "Route": "script.js",
+      "AssetFile": "C:\\Users\\Matheus\\Documents\\ProjetoSiteOnline\\JOGO_DA_VELHA_ONLINE_SALAS\\wwwroot\\script.js",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "2974"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"j5dLtrXqQ2BnMmUpjge92TAZfqKEfa3t6ybGRdW6pvo=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Fri, 09 Jan 2026 22:34:07 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-j5dLtrXqQ2BnMmUpjge92TAZfqKEfa3t6ybGRdW6pvo="
+        }
+      ]
+    },
+    {
+      "Route": "script.js.gz",
+      "AssetFile": "C:\\Users\\Matheus\\Documents\\ProjetoSiteOnline\\JOGO_DA_VELHA_ONLINE_SALAS\\obj\\Debug\\net9.0\\compressed\\88r7xuc7cq-bpsdhphsxd.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "918"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"y6NAMvDdcwBG9weaWpiCf4/+xbVe8Nrqg1y/E+SOIJQ=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Fri, 09 Jan 2026 22:34:07 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-y6NAMvDdcwBG9weaWpiCf4/+xbVe8Nrqg1y/E+SOIJQ="
+        }
+      ]
+    },
+    {
+      "Route": "style.css",
+      "AssetFile": "C:\\Users\\Matheus\\Documents\\ProjetoSiteOnline\\JOGO_DA_VELHA_ONLINE_SALAS\\obj\\Debug\\net9.0\\compressed\\6mpiudmka1-sbziltleod.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.001161440186"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "860"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"fb/k4ZQVpr9k+pyAl4mTuXAblEgouiPFVq3eP4+0Z/Y=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Fri, 09 Jan 2026 00:56:19 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"qOMDCLoSASzd1kmKimkZNd8sBZOVat0yUhZI5wvreww=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-qOMDCLoSASzd1kmKimkZNd8sBZOVat0yUhZI5wvreww="
+        }
+      ]
+    },
+    {
+      "Route": "style.css",
+      "AssetFile": "C:\\Users\\Matheus\\Documents\\ProjetoSiteOnline\\JOGO_DA_VELHA_ONLINE_SALAS\\wwwroot\\style.css",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "2322"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"qOMDCLoSASzd1kmKimkZNd8sBZOVat0yUhZI5wvreww=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Fri, 09 Jan 2026 00:56:19 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-qOMDCLoSASzd1kmKimkZNd8sBZOVat0yUhZI5wvreww="
+        }
+      ]
+    },
+    {
+      "Route": "style.css.gz",
+      "AssetFile": "C:\\Users\\Matheus\\Documents\\ProjetoSiteOnline\\JOGO_DA_VELHA_ONLINE_SALAS\\obj\\Debug\\net9.0\\compressed\\6mpiudmka1-sbziltleod.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "860"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"fb/k4ZQVpr9k+pyAl4mTuXAblEgouiPFVq3eP4+0Z/Y=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Fri, 09 Jan 2026 00:56:19 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-fb/k4ZQVpr9k+pyAl4mTuXAblEgouiPFVq3eP4+0Z/Y="
+        }
+      ]
+    },
+    {
+      "Route": "style.sbziltleod.css",
+      "AssetFile": "C:\\Users\\Matheus\\Documents\\ProjetoSiteOnline\\JOGO_DA_VELHA_ONLINE_SALAS\\obj\\Debug\\net9.0\\compressed\\6mpiudmka1-sbziltleod.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.001161440186"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "860"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"fb/k4ZQVpr9k+pyAl4mTuXAblEgouiPFVq3eP4+0Z/Y=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Fri, 09 Jan 2026 00:56:19 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"qOMDCLoSASzd1kmKimkZNd8sBZOVat0yUhZI5wvreww=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "sbziltleod"
+        },
+        {
+          "Name": "label",
+          "Value": "style.css"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-qOMDCLoSASzd1kmKimkZNd8sBZOVat0yUhZI5wvreww="
+        }
+      ]
+    },
+    {
+      "Route": "style.sbziltleod.css",
+      "AssetFile": "C:\\Users\\Matheus\\Documents\\ProjetoSiteOnline\\JOGO_DA_VELHA_ONLINE_SALAS\\wwwroot\\style.css",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "2322"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"qOMDCLoSASzd1kmKimkZNd8sBZOVat0yUhZI5wvreww=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Fri, 09 Jan 2026 00:56:19 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "sbziltleod"
+        },
+        {
+          "Name": "label",
+          "Value": "style.css"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-qOMDCLoSASzd1kmKimkZNd8sBZOVat0yUhZI5wvreww="
+        }
+      ]
+    },
+    {
+      "Route": "style.sbziltleod.css.gz",
+      "AssetFile": "C:\\Users\\Matheus\\Documents\\ProjetoSiteOnline\\JOGO_DA_VELHA_ONLINE_SALAS\\obj\\Debug\\net9.0\\compressed\\6mpiudmka1-sbziltleod.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "860"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"fb/k4ZQVpr9k+pyAl4mTuXAblEgouiPFVq3eP4+0Z/Y=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Fri, 09 Jan 2026 00:56:19 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "sbziltleod"
+        },
+        {
+          "Name": "label",
+          "Value": "style.css.gz"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-fb/k4ZQVpr9k+pyAl4mTuXAblEgouiPFVq3eP4+0Z/Y="
+        }
+      ]
+    }
+  ]
+}
